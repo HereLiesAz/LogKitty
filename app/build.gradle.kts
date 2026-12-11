@@ -220,7 +220,7 @@ configurations.all {
             val n = requested.name
             when {
                 g == "commons-logging" && n == "commons-logging" -> {
-                    useTarget("org.slf4j:jcl-over-slf4j:2.0.18")
+                    useTarget("org.slf4j:jcl-over-slf4j:2.0.20")
                     because("Avoids duplicate classes with jcl-over-slf4j")
                 }
                 g == "com.google.guava" && n == "guava" -> {
@@ -290,6 +290,8 @@ dependencies {
 
     // Play in-app updates (flexible) — prompts Play users to update without leaving the app.
     implementation(libs.play.app.update)
+    implementation("com.github.HereLiesAz.AzNavRail:aznavrail-updates-compat:e7f970f591f14ec9fa332da2ee2408a1d2fbcaa4")
+    implementation("com.github.HereLiesAz.AzNavRail:aznavrail-updates-play-compat:e7f970f591f14ec9fa332da2ee2408a1d2fbcaa4")
 
     // Keep libraries needed for UI and logging
     implementation(libs.androidx.core.ktx)
