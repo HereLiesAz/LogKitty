@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/LogKitty",
+  "repository_id": "1135328959",
+  "workflow_path": ".github/workflows/android-play-release.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "49469642608",
+  "attempt": "1",
+  "created_at": "2026-12-15T05:16:20Z",
+  "conclusion": "success",
+  "target_sha": "ac8b7dffd8fc03e1910e6830bf89a67cca8d782f",
+  "target_ref": "main",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 71268,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 71268,
+        "sha": "fdc65140390fdafb2af4682f5c59e7e705f73281"
+      }
+    ]
+  }
+}
